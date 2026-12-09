@@ -1,33 +1,33 @@
 # Homebrew formula for datui. Placeholders are substituted by .github/workflows/publish-packages.yml
-# when updating the tap: 0.4.15, https://github.com/derekwisong/datui/releases/download/v0.4.15/datui-v0.4.15-aarch64-apple-darwin.tar.gz, 0ea25762619fe444d21b44d8145c840212700720e1b7681aa0c22beacaff4217,
-# https://github.com/derekwisong/datui/releases/download/v0.4.15/datui-v0.4.15-x86_64-apple-darwin.tar.gz, c6fa39b63f32f95beeeefc9da14c4b6a2616b889ad865ff4bd60b91331c3870d, and the URL_LINUX_*/SHA_LINUX_* pairs.
+# when updating the tap: 0.5.0, https://github.com/derekwisong/datui/releases/download/v0.5.0/datui-v0.5.0-aarch64-apple-darwin.tar.gz, 3fd0519605bbfb1c8e22a74bbf24ceff3502452b731d16bdb784fa1933baee8f,
+# https://github.com/derekwisong/datui/releases/download/v0.5.0/datui-v0.5.0-x86_64-apple-darwin.tar.gz, a7d37d2d8ffebdfa29482ddf4692612c466063651614958ff6d8e514034cf99f, and the URL_LINUX_*/SHA_LINUX_* pairs.
 class Datui < Formula
 # generated: desc
   desc "Explore tabular data in your terminal: Parquet, CSV, JSON and more"
 # end generated: desc
   homepage "https://github.com/derekwisong/datui"
-  version "0.4.15"
+  version "0.5.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/derekwisong/datui/releases/download/v0.4.15/datui-v0.4.15-aarch64-apple-darwin.tar.gz"
-      sha256 "0ea25762619fe444d21b44d8145c840212700720e1b7681aa0c22beacaff4217"
+      url "https://github.com/derekwisong/datui/releases/download/v0.5.0/datui-v0.5.0-aarch64-apple-darwin.tar.gz"
+      sha256 "3fd0519605bbfb1c8e22a74bbf24ceff3502452b731d16bdb784fa1933baee8f"
     end
     on_intel do
-      url "https://github.com/derekwisong/datui/releases/download/v0.4.15/datui-v0.4.15-x86_64-apple-darwin.tar.gz"
-      sha256 "c6fa39b63f32f95beeeefc9da14c4b6a2616b889ad865ff4bd60b91331c3870d"
+      url "https://github.com/derekwisong/datui/releases/download/v0.5.0/datui-v0.5.0-x86_64-apple-darwin.tar.gz"
+      sha256 "a7d37d2d8ffebdfa29482ddf4692612c466063651614958ff6d8e514034cf99f"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/derekwisong/datui/releases/download/v0.4.15/datui-v0.4.15-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "aea851d90833ad18660953d20eb8f98381b55808a04fa1723d5cf674decdf650"
+      url "https://github.com/derekwisong/datui/releases/download/v0.5.0/datui-v0.5.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "11a4f39152b77b5bcabfcc03c472d26bca9566dd1c6835bb1d71acaf18b30f07"
     end
     on_intel do
-      url "https://github.com/derekwisong/datui/releases/download/v0.4.15/datui-v0.4.15-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "0145d780de13ded630132c5eb471cbd454e5edbb419a2a241d9d6b121aba7265"
+      url "https://github.com/derekwisong/datui/releases/download/v0.5.0/datui-v0.5.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "adbaa2e434a2364b1d4289bf2b4955543466c7030928d300379b3e3ff22fd8e4"
     end
   end
 
